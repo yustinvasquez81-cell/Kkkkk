@@ -1,2 +1,9 @@
 https://docs.google.com/document/d/1Kzi2OBkGALJ94SR8xbeCg2aEx7ko5XKHcEVcWs774bk/edit?safe=active&tab=t.vjgor4xf1yfu
 https://start.me/p/Dam51o/homework
+https://s3.amazonaws.com/fernprep/index.html
+http://s3.dualstack.us-east-1.amazonaws.com/bullbstlol/index.html
+http://cdn.jsdelivr.net/gh/career-plans/-/index.svg
+http://cdn.jsdelivr.net/gh/freezenovasrl/cdn/duckmath.svg
+https://s3.dualstack.us-east-1.amazonaws.com/ralsei/index.html
+https://onyxstudy.s3-fips.dualstack.us-east-1.amazonaws.com/index.html
+https://studycove.s3.dualstack.us-east-1.amazonaws.com/index.svg
